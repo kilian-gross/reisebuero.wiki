@@ -4,6 +4,5 @@
 ├── css
 ├── resources
 ├── js
-├── pages
 └── index.php
 ```
